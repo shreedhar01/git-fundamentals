@@ -4,4 +4,4 @@ really
 do it or else
 this 
 or
-this is just a hyp
+this is just a rebase check lets use --amend
